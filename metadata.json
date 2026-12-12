@@ -1,0 +1,8 @@
+{
+  "name": "SeatSpot",
+  "description": "Campus seat availability tracker featuring live occupancy dashboards, interactive seat maps, QR-code and crowdsourced reporting, simulated AI occupancy detection, and student seat reviews.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
